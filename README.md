@@ -27,4 +27,4 @@ Pola candle tidak memastikan arah harga. Selalu cek hasil backtest untuk aset & 
 Sinyal berbasis aturan teknikal, **bukan saran investasi**. Risiko trading sepenuhnya tanggung jawab pengguna.
 
 ---
-Develop Program By Nurman Catra
+Develop by "NC"
